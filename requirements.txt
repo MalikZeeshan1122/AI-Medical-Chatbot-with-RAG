@@ -1,0 +1,22 @@
+# Core dependencies
+streamlit==1.32.0
+python-dotenv==1.0.1
+groq==0.4.2
+
+# Voice processing dependencies
+pyttsx3==2.90
+SpeechRecognition==3.10.1
+gTTS==2.5.1
+PyAudio==0.2.14
+sounddevice==0.4.6
+soundfile==0.12.1
+numpy==1.26.4
+
+# Audio processing dependencies
+pydub==0.25.1
+ffmpeg-python==0.2.0
+
+# Data visualization and analysis
+pandas==2.2.1
+plotly==5.19.0
+openpyxl==3.1.2 
